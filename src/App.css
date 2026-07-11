@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #FCE4EC;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    color:white;
+    position: sticky;
+    top:0;
+     background: linear-gradient(135deg, #FFB6C1, #F48FB1, #EC407A);
+    padding: 15px 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.navbar h1{
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.list{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.list li{
+    cursor: pointer;
+    font-size: 18px;
+}
+.banner{
+    width: 100%;
+    height: 800px;
+    overflow: hidden;
+}
+.banner img{
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+}
+.container{
+    background: linear-gradient(to bottom, #FFF0F5, #FCE4EC);
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 80px;
+    padding: 40px 100px;
+}
+
+.card{
+   /* width: 220px;  */
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit:cover ;
+}
+
+.card h1{
+    font-size: 24px;
+    margin: 15px 0 10px;
+    color: #d81b60;
+}
+
+.card h3{
+    color: #444;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.card button{
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #FFB6C1, #F48FB1, #EC407A);;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+  
+}
+
+.card button:hover{
+    background: #d81b60;
+}
